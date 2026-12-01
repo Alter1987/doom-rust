@@ -1,0 +1,13 @@
+[package]
+name = "sndserv"
+version = "1.10.0"
+edition = "2021"
+description = "Port of the linuxdoom sound server"
+
+[[bin]]
+name = "sndserver"
+path = "src/main.rs"
+
+[dependencies]
+w32 = { path = "../w32" }
+

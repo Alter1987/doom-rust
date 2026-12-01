@@ -1,0 +1,7 @@
+﻿[package]
+name = "w32"
+version = "0.1.0"
+edition = "2021"
+description = "Minimal Win32 bindings shared by the rdoom workspace"
+
+[dependencies]

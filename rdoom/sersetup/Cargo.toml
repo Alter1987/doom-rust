@@ -1,0 +1,8 @@
+﻿[package]
+name = "sersetup"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+w32 = { path = "../w32" }
+

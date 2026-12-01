@@ -1,0 +1,5 @@
+target/
+*.wad
+*.exe
+*.pdb
+*.log

@@ -1,0 +1,12 @@
+[package]
+name = "rdoom"
+version = "1.11.0"
+edition = "2021"
+description = "Rust port of the linuxdoom-1.10 engine"
+
+[[bin]]
+name = "rdoom"
+path = "src/main.rs"
+
+[dependencies]
+w32 = { path = "../w32" }
